@@ -300,3 +300,68 @@ color: white !important;
   font-size: 1rem;
 }
 }
+
+/* ---------- responsive fixes ---------- */
+html, body { overflow-x: hidden; }
+img { max-width: 100%; }
+
+.contact-form { width: 50%; }
+.contact-alert { width: 75%; }
+.contact-field { width: 50%; }
+.page-alert { width: 50%; }
+.video-wrap { width: 50%; }
+.video-wrap > div, .video-wrap iframe { width: 100% !important; }
+.video-wrap iframe { height: auto !important; aspect-ratio: 16 / 9; }
+.second-section-details { justify-content: center; }
+.second-section-details .video-wrap { margin: 0 auto; }
+
+@media screen and (max-width: 1200px) {
+  .details-movie { padding: 3rem 3rem 0; }
+  .contact-form { width: 70%; }
+  .contact-field { width: 70%; }
+  .video-wrap { width: 70%; }
+}
+
+@media screen and (max-width: 992px) {
+  .page-alert { width: 80%; }
+  .contact-form { width: 90%; }
+  .contact-alert { width: 90%; }
+  .contact-field { width: 80%; }
+  .video-wrap { width: 90%; }
+  .first-section-details { flex-direction: column-reverse; align-items: center; padding: 6rem 1rem 2rem; }
+  .first-section-details > .details-movie,
+  .first-section-details > .box-poster-details { width: 100%; max-width: 100%; flex: 0 0 auto; }
+  .details-movie { padding: 1.5rem 1rem 0; }
+  .box-poster-details { height: auto; margin-top: 0; display: flex; justify-content: center; padding: 0 !important; }
+  .details-poster { height: auto; width: auto; max-width: 70%; max-height: 420px; }
+  .play-icon-poster { bottom: 15px; left: auto; }
+  .output-search { width: 94%; right: 3%; top: 4.2rem; }
+  .output-search .img-search { width: 20%; }
+  .search-box { width: 100% !important; }
+  .search-container.show { width: 100%; }
+  .poster { height: auto; aspect-ratio: 2 / 3; object-fit: cover; }
+  .first-section-in-yourmoovies { padding-top: 6rem; }
+  .notmatch { padding-bottom: 30vh; }
+}
+
+@media screen and (max-width: 576px) {
+  .page-alert, .contact-form, .contact-alert, .contact-field { width: 94%; }
+  .contact-form { padding-left: 0 !important; padding-right: 0 !important; }
+  .contact-alert h4 { font-size: 1.1rem; }
+  .page-alert h3, .page-alert h4, .notmatch h2 { font-size: 1.15rem; }
+  .film-name { letter-spacing: 8px; font-size: 1.7rem; }
+  .contain { height: 90vh; }
+  .contain p.w-75 { width: 90% !important; }
+  .details h5 { font-size: .85rem; }
+  .details .btn { font-size: .8rem; padding: .25rem .5rem; }
+  .video-wrap { width: 100%; padding: 0 .5rem; }
+  .details-poster { max-width: 80%; }
+  .custom-pagination .MuiPaginationItem-root { min-width: 28px; height: 28px; margin: 0 1px; font-size: .75rem; }
+}
+
+@media screen and (max-width: 992px) {
+  .details { padding: .4rem .3rem; overflow: hidden; }
+  .details h5 { margin-top: .4rem !important; margin-bottom: 0; }
+  .details .btn { margin-top: .5rem !important; }
+}
+.row > .page-alert{flex:0 0 auto}

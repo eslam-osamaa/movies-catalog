@@ -62,7 +62,7 @@ function Details() {
         </div>
       </section>
       <section className="second-section-details py-5">
-        <div className="w-50">
+        <div className="video-wrap">
           {vedio ? (
             <YouTube videoId={vedio} id="ved"/>
           ) : (

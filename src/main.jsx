@@ -8,7 +8,7 @@ import 'bootstrap/dist/js/bootstrap.js'
 import { BrowserRouter } from 'react-router-dom'
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter basename='/Movies/'>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <App></App>
     </BrowserRouter>
   </React.StrictMode>,

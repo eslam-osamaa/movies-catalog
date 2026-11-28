@@ -17,8 +17,8 @@ import { useNavigate } from 'react-router-dom';
   return (
     <>
       <section className="contactus-section">
-        <form className=" mx-auto text-center py-5 w-50" id='form' onSubmit={sendEmail} >
-          <div className="alert alert-danger-1 py-2 rounded-4 w-75 mx-auto">
+        <form className=" mx-auto text-center py-5 contact-form px-3" id='form' onSubmit={sendEmail} >
+          <div className="alert alert-danger-1 py-2 rounded-4 mx-auto contact-alert">
             <h4 className="px-3 mx-auto text-white change-font">
               If you want contact-us please do not hesitate..!
             </h4>
@@ -28,27 +28,27 @@ import { useNavigate } from 'react-router-dom';
             name="from_name"
             id="from_name"
             placeholder="Your name..."
-            className="change-font fw-medium form-control mx-auto w-50 mt-5"
+            className="change-font fw-medium form-control mx-auto contact-field mt-5"
           />
           <input
             type="text"
             name="email"
             id="email"
             placeholder="Your Email..."
-            className="change-font fw-medium form-control mx-auto w-50 mt-3"
+            className="change-font fw-medium form-control mx-auto contact-field mt-3"
           />
           <input
             type="text"
             name="subject"
             id="subject"
             placeholder="Msg subject..."
-            className="change-font fw-medium form-control mx-auto w-50 mt-3"
+            className="change-font fw-medium form-control mx-auto contact-field mt-3"
           />
           <textarea
             placeholder="Msg...."
             name="message"
             id='message'
-            className="change-font form-control w-50 mx-auto mt-3 fw-medium"
+            className="change-font form-control mx-auto contact-field mt-3 fw-medium"
           />
           <input
             type="submit"
